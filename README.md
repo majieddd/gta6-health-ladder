@@ -1,5 +1,6 @@
-# Health ladder
+# Health ladders
 
-Example clip of a health ranking ladder graphic that reorders when a player takes damage.
+Transparent ladder layers for the GTA 6 six stars video, with a timeline showing where each one goes.
 
-View it: https://majieddd.github.io/gta6-health-ladder/
+- Page: https://majieddd.github.io/gta6-health-ladder/
+- Layers: [latest release](https://github.com/majieddd/gta6-health-ladder/releases/latest)
